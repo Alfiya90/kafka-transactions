@@ -1,0 +1,5 @@
+C:\Users\a.ismagilova\IdeaProjects\kafka-transactions\deposite-sevice\src\main\java\com\example\depositesevice\config\KafkaConsumerConfig.java
+C:\Users\a.ismagilova\IdeaProjects\kafka-transactions\deposite-sevice\src\main\java\com\example\depositesevice\consumer\KafkaJsonConsumer.java
+C:\Users\a.ismagilova\IdeaProjects\kafka-transactions\deposite-sevice\src\main\java\com\example\depositesevice\DepositeServiceApplication.java
+C:\Users\a.ismagilova\IdeaProjects\kafka-transactions\deposite-sevice\src\main\java\com\example\depositesevice\exception\NonRetryableException.java
+C:\Users\a.ismagilova\IdeaProjects\kafka-transactions\deposite-sevice\src\main\java\com\example\depositesevice\exception\RetryableException.java

@@ -1,0 +1,4 @@
+com\example\core\DepositRequestEvent$DepositRequestEventBuilder.class
+com\example\core\DepositRequestEvent.class
+com\example\core\WithdrawalRequestEvent.class
+com\example\core\WithdrawalRequestEvent$WithdrawalRequestEventBuilder.class

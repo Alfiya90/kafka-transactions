@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/core/core.iml" filepath="$PROJECT_DIR$/core/core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/deposite-sevice/deposite-sevice.iml" filepath="$PROJECT_DIR$/deposite-sevice/deposite-sevice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/deposite-sevice/src/main/java/com/example/depositesevice/deposite-sevice (1).iml" filepath="$PROJECT_DIR$/deposite-sevice/src/main/java/com/example/depositesevice/deposite-sevice (1).iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/kafka-transactions.iml" filepath="$PROJECT_DIR$/.idea/kafka-transactions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/mock-server/mock-server.iml" filepath="$PROJECT_DIR$/mock-server/mock-server.iml" />
+      <module fileurl="file://$PROJECT_DIR$/transfer-service/transfer-service.iml" filepath="$PROJECT_DIR$/transfer-service/transfer-service.iml" />
+      <module fileurl="file://$PROJECT_DIR$/withdrawal-service/withdrawal-service.iml" filepath="$PROJECT_DIR$/withdrawal-service/withdrawal-service.iml" />
+    </modules>
+  </component>
+</project>

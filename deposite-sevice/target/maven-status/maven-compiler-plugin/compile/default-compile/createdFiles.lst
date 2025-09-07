@@ -1,0 +1,5 @@
+com\example\depositesevice\exception\NonRetryableException.class
+com\example\depositesevice\config\KafkaConsumerConfig.class
+com\example\depositesevice\exception\RetryableException.class
+com\example\depositesevice\consumer\KafkaJsonConsumer.class
+com\example\depositesevice\DepositeServiceApplication.class
